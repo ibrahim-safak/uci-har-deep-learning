@@ -1,0 +1,21 @@
+# Veri seti ve büyük arşivler (otomatik çıkarılır/indirilir)
+data/
+*.zip
+
+# Model ağırlık dosyaları (python main.py ile yeniden üretilir)
+outputs/checkpoints/
+
+# Python / Jupyter geçici dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# İşletim sistemi ve harici ödev yönergesi
+.DS_Store
+Thumbs.db
+~$*.docx
+Derin_Ogrenme_Donem_Projesi_onerileri.docx

@@ -1,0 +1,54 @@
+[
+  {
+    "Model": "Derin MLP (561 Öznitelik)",
+    "Accuracy_%": 96.0,
+    "Macro_Precision_%": 96.09,
+    "Macro_Recall_%": 95.92,
+    "Macro_F1_%": 95.99,
+    "Weighted_F1_%": 95.99,
+    "ROC_AUC_OvR": 0.9956,
+    "Parametre_Sayisi": 185862,
+    "Egitim_Suresi_sn": 11.9,
+    "Cikarim_ms_ornek": 0.0089,
+    "En_Iyi_Epoch": 21
+  },
+  {
+    "Model": "BiLSTM (Ham Sinyal)",
+    "Accuracy_%": 95.52,
+    "Macro_Precision_%": 95.62,
+    "Macro_Recall_%": 95.55,
+    "Macro_F1_%": 95.5,
+    "Weighted_F1_%": 95.5,
+    "ROC_AUC_OvR": 0.9971,
+    "Parametre_Sayisi": 604550,
+    "Egitim_Suresi_sn": 46.0,
+    "Cikarim_ms_ornek": 0.0768,
+    "En_Iyi_Epoch": 16
+  },
+  {
+    "Model": "1D-CNN (Ham Sinyal)",
+    "Accuracy_%": 94.67,
+    "Macro_Precision_%": 94.78,
+    "Macro_Recall_%": 94.8,
+    "Macro_F1_%": 94.77,
+    "Weighted_F1_%": 94.65,
+    "ROC_AUC_OvR": 0.9952,
+    "Parametre_Sayisi": 209606,
+    "Egitim_Suresi_sn": 23.6,
+    "Cikarim_ms_ornek": 0.0146,
+    "En_Iyi_Epoch": 13
+  },
+  {
+    "Model": "CNN-BiLSTM-Attention (Ham Sinyal)",
+    "Accuracy_%": 92.09,
+    "Macro_Precision_%": 92.15,
+    "Macro_Recall_%": 92.35,
+    "Macro_F1_%": 92.18,
+    "Weighted_F1_%": 92.1,
+    "ROC_AUC_OvR": 0.9854,
+    "Parametre_Sayisi": 754503,
+    "Egitim_Suresi_sn": 23.6,
+    "Cikarim_ms_ornek": 0.0347,
+    "En_Iyi_Epoch": 7
+  }
+]

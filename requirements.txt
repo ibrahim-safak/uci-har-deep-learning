@@ -1,0 +1,14 @@
+# Derin Öğrenme Dönem Projesi - Proje 4 (UCI HAR) Bağımlılıkları
+# GPU (NVIDIA RTX 4050 CUDA) için PyTorch kurulumu:
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cu124
+# CPU için PyTorch kurulumu:
+#   python -m pip install torch
+torch>=2.1.0
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+tqdm>=4.66.0
+jupyter>=1.0.0

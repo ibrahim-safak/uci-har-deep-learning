@@ -1,0 +1,5 @@
+﻿Model,Accuracy_%,Macro_Precision_%,Macro_Recall_%,Macro_F1_%,Weighted_F1_%,ROC_AUC_OvR,Parametre_Sayisi,Egitim_Suresi_sn,Cikarim_ms_ornek,En_Iyi_Epoch
+Derin MLP (561 Öznitelik),96.0,96.09,95.92,95.99,95.99,0.9956,185862,11.9,0.0089,21
+BiLSTM (Ham Sinyal),95.52,95.62,95.55,95.5,95.5,0.9971,604550,46.0,0.0768,16
+1D-CNN (Ham Sinyal),94.67,94.78,94.8,94.77,94.65,0.9952,209606,23.6,0.0146,13
+CNN-BiLSTM-Attention (Ham Sinyal),92.09,92.15,92.35,92.18,92.1,0.9854,754503,23.6,0.0347,7
